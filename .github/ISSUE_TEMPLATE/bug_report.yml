@@ -1,0 +1,33 @@
+name: Bug report
+description: lexlegis does something wrong
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Remove secrets and personal data before you send this.
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: lexlegis version or commit, Python version and pytest version
+    validations:
+      required: true
+  - type: textarea
+    id: law
+    attributes:
+      label: The smallest law that shows the problem
+      render: python
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result, with the seed
+    validations:
+      required: true

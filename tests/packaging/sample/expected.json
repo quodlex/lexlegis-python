@@ -1,0 +1,20 @@
+{
+  "spec": "0.1",
+  "laws": [
+    {
+      "name": "failing",
+      "status": "failed",
+      "reason": "check",
+      "message": "always broken",
+      "seed": 1,
+      "runs": 2,
+      "steps": []
+    },
+    {
+      "name": "passing",
+      "status": "passed",
+      "seed": 1,
+      "runs": 3
+    }
+  ]
+}

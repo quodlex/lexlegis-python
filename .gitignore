@@ -1,0 +1,35 @@
+.venv/
+__pycache__/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.hypothesis/
+dist/
+build/
+
+# Bytecode and coverage
+*.py[cod]
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Mutation testing (mutmut)
+mutants/
+.mutmut-cache/
+
+# Other tools and local state
+.tox/
+.nox/
+.python-version
+.env
+.env.*
+.claude/settings.local.json
+graphify-out/
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store

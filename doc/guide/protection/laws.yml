@@ -1,0 +1,36 @@
+# The law job. See doc/guide/law-protection.md. Not verified on any host.
+# Copy this file to .github/workflows/laws.yml, and set the branches that receive merges.
+# Keep the command in this file. Add no path filter and no condition.
+# Each action is pinned by a commit hash. Check the new version before you change a hash.
+name: laws
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  laws:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: install
+        run: python -m pip install -r requirements.txt
+      # Exit code 0: each law passed. 1: a law failed. 2: laws did not run, and no JSON file exists.
+      - name: laws
+        run: lexlegis --json=${{ runner.temp }}/lexlegis.json
+      # The report can hold secrets or personal data. Use test data only.
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: ${{ !cancelled() }}
+        with:
+          name: lexlegis-report
+          path: ${{ runner.temp }}/lexlegis.json
+          if-no-files-found: ignore
+          retention-days: 7

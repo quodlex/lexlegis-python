@@ -1,0 +1,14 @@
+# Protect the laws. See doc/guide/law-protection.md. Not verified on any host.
+# Add these lines at the end of .github/CODEOWNERS, because a later matching line wins.
+# Replace @your-org/law-approvers with the people or the team who approve law changes. They need write access.
+# Also add each script, setup file or configuration file that the law job or a law reads.
+/laws/                @your-org/law-approvers
+/conftest.py          @your-org/law-approvers
+/pyproject.toml       @your-org/law-approvers
+/requirements*.txt    @your-org/law-approvers
+/uv.lock              @your-org/law-approvers
+/poetry.lock          @your-org/law-approvers
+/pytest.ini           @your-org/law-approvers
+/tox.ini              @your-org/law-approvers
+/setup.cfg            @your-org/law-approvers
+/.github/             @your-org/law-approvers
