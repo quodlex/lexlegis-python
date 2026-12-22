@@ -6,7 +6,7 @@ An example test checks only the sequences that you thought of. Many bugs need a 
 
 **A pass is not proof.** It means only that the search found no failure.
 
-lexlegis follows the [lexlegis specification](https://github.com/quodlex/lexlegis-spec/blob/main/doc/spec/lexlegis.md), which is a draft. **Status: not published.** The package is not on PyPI, and its version is `0.0.0`. The licence is MIT.
+lexlegis follows the [lexlegis specification](https://github.com/quodlex/lexlegis-spec/blob/main/doc/spec/lexlegis.md), which is a draft. **Status: not published.** The package is not on PyPI, and its version is `0.1.0`, a pre-release. The licence is MIT.
 
 ## Requirements
 

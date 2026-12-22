@@ -18,7 +18,7 @@
 - [Hardening and release PRD (phases 4 and 5)](specs/spec-release.md)
 - [Guide: protect laws from unapproved changes](guide/law-protection.md)
 - [README](../README.md)
-- [Release notes 0.1.0 (draft)](release-notes-0.1.0.md)
+- [Release notes 0.1.0](release-notes-0.1.0.md)
 - [Changelog](../CHANGELOG.md)
 - [ADR 0006: Language limits of the Python library](adr/0006-language-limits.md)
 - [Packaging check: `scripts/check-package.sh` and `tests/packaging/`](../scripts/check-package.sh)

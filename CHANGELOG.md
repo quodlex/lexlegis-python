@@ -4,7 +4,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
-The first version, planned as 0.1.0, follows version 0.1 of the specification, which is a draft. The version in `pyproject.toml` stays `0.0.0` until the owner publishes. A later change of the draws or of the shrinking passes changes what a seed gives.
+This is version 0.1.0, a pre-release. It follows version 0.1 of the specification, which is a draft. A later change of the draws or of the shrinking passes changes what a seed gives.
 
 - New command `lexlegis`. It finds the law files under `laws/`, runs them under pytest in a child process and exits with 0 when each law passed, 1 when a law failed and 2 when laws did not run. Each cause of exit code 2 is named on standard error.
 - New text report with a replay line, and `--json=<file>` for the JSON report of the specification. `--law=<name>` runs one law.
