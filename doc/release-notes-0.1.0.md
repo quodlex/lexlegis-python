@@ -1,6 +1,6 @@
-# Release notes: lexlegis 0.1.0 (draft)
+# Release notes: lexlegis 0.1.0 (pre-release)
 
-**Status: draft.** The owner has not published this version. The version in `pyproject.toml` stays `0.0.0` until the owner decides. The licence is MIT.
+**Status: pre-release.** This version is on GitHub only and is not on PyPI. The licence is MIT.
 
 This is the first version of lexlegis for Python. It follows version 0.1 of the [lexlegis specification](https://github.com/quodlex/lexlegis-spec/blob/main/doc/spec/lexlegis.md). **The specification is a draft**, so the shape of laws, reports and exit codes can still change in a later version.
 

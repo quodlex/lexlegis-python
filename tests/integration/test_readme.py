@@ -40,7 +40,7 @@ def test_the_heading_says_how_many_code_lines_the_example_has() -> None:
 
 @pytest.mark.parametrize(
     "word",
-    ["not published", "0.0.0", "exit code", "--json", "LEXLEGIS_SEED", "pytest 9", "Python 3.11"],
+    ["not published", "0.1.0", "exit code", "--json", "LEXLEGIS_SEED", "pytest 9", "Python 3.11"],
 )
 def test_the_readme_keeps_its_required_words(word: str) -> None:
     assert word.lower() in README.lower()
