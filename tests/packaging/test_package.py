@@ -40,14 +40,14 @@ def test_the_wheel_holds_the_package_and_py_typed_and_no_tests(wheel_names: list
     assert "lexlegis/py.typed" in wheel_names
     assert "lexlegis/__init__.py" in wheel_names
     tops = {n.split("/")[0] for n in wheel_names}
-    assert tops == {"lexlegis", "lexlegis-0.1.0.dist-info"}, tops
+    assert tops == {"lexlegis", "lexlegis-0.1.1.dist-info"}, tops
     assert not [n for n in wheel_names if "test" in n.split("/")[0:-1] or "__pycache__" in n]
 
 
 def test_the_wheel_declares_the_command_the_plugin_and_only_pytest() -> None:
     with zipfile.ZipFile(one("lexlegis-*.whl")) as z:
-        meta = message_from_string(z.read("lexlegis-0.1.0.dist-info/METADATA").decode())
-        entry = z.read("lexlegis-0.1.0.dist-info/entry_points.txt").decode()
+        meta = message_from_string(z.read("lexlegis-0.1.1.dist-info/METADATA").decode())
+        entry = z.read("lexlegis-0.1.1.dist-info/entry_points.txt").decode()
     runtime = [r for r in meta.get_all("Requires-Dist") or [] if "extra ==" not in r]
     assert runtime == ["pytest<10,>=9"]
     assert meta["Requires-Python"] == ">=3.11"

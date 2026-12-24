@@ -6,7 +6,7 @@ An example test checks only the sequences that you thought of. Many bugs need a 
 
 **A pass is not proof.** It means only that the search found no failure.
 
-lexlegis follows the [lexlegis specification](https://github.com/quodlex/lexlegis-spec/blob/main/doc/spec/lexlegis.md), which is a draft. **Status: not published.** The package is not on PyPI, and its version is `0.1.0`, a pre-release. The licence is MIT.
+lexlegis follows the [lexlegis specification](https://github.com/quodlex/lexlegis-spec/blob/main/doc/spec/lexlegis.md), which is a draft. **Status: not published.** The package is not on PyPI, and its version is `0.1.1`, a pre-release. The licence is MIT.
 
 ## Requirements
 
@@ -108,6 +108,7 @@ The last step is a `withdraw` that leaves a balance of -1. Run the replay line t
 | [`command.md`](doc/guide/command.md) | The `lexlegis` command, law discovery and exit codes |
 | [`report.md`](doc/guide/report.md) | The text report and the JSON file |
 | [`reset.md`](doc/guide/reset.md) | Reset state between runs with `before_run` and `after_run` |
+| [`writing-laws.md`](doc/guide/writing-laws.md) | Helpers, shared bases, setup variants, what `check` sees first |
 | [`limits.md`](doc/guide/limits.md) | Every limit of the package |
 | [`law-protection.md`](doc/guide/law-protection.md) | Protect laws from unapproved changes |
 

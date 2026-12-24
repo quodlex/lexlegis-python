@@ -224,6 +224,19 @@ def test_a_law_that_cannot_be_created_says_what_it_raised() -> None:
     assert e.value.what == "the law could not be created, it raised ValueError: late"
 
 
+def test_an_unfinished_law_class_says_how_to_share_code() -> None:
+    class HalfLaw(Law):  # no `check`: the class is still abstract, as a shared base is
+        def given(self) -> None: ...
+
+        def actions(self) -> list[Any]:
+            return []
+
+    with pytest.raises(ConfigurationError) as e:
+        execute(HalfLaw, seed=1)  # type: ignore[type-abstract]
+    assert "abstract" in e.value.what
+    assert "shared base must not subclass Law" in e.value.what
+
+
 def test_a_vacuous_report_has_the_name_and_the_seed() -> None:
     law = build(
         "VacuousLaw",

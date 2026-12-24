@@ -4,6 +4,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-24
+
+- A law class that is still abstract now gets an error that says a shared base must be a plain mixin class, listed before `Law`. The behaviour and the exit code (2) are unchanged.
+- New guide `doc/guide/writing-laws.md`: helper files in `laws/` (import them as `laws._name`), shared bases, varying the setup with a first action, and what `check` sees first.
+
+## [0.1.0] - 2026-12-22
+
 This is version 0.1.0, a pre-release. It follows version 0.1 of the specification, which is a draft. A later change of the draws or of the shrinking passes changes what a seed gives.
 
 - New command `lexlegis`. It finds the law files under `laws/`, runs them under pytest in a child process and exits with 0 when each law passed, 1 when a law failed and 2 when laws did not run. Each cause of exit code 2 is named on standard error.

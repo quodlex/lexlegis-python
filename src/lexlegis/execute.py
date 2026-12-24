@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import inspect
 import os
 from collections.abc import Callable, Mapping
 
@@ -72,8 +73,15 @@ def _search(
     try:
         probe = law_class()
     except Exception as e:
+        hint = (
+            ". A law that is still abstract lacks given, actions or check. "
+            "A shared base must not subclass Law: write it as a plain mixin class "
+            "and list it before Law, for example class MyLaw(Shared, Law)"
+            if inspect.isabstract(law_class)
+            else ""
+        )
         raise ConfigurationError(
-            f"the law could not be created, it raised {describe_thrown(e)}"
+            f"the law could not be created, it raised {describe_thrown(e)}{hint}"
         ) from None
     runs = read_limit(probe, "runs")
     max_actions = read_limit(probe, "max_actions")
